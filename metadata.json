@@ -1,0 +1,6 @@
+{
+  "name": "ArkaSena Digital Printing",
+  "description": "Website resmi ArkaSena Digital Printing - Cetak Cepat, Hasil Cemerlang. Melayani A3+, Dokumen Edukasi, Large Format Banner, Merchandise & Jasa Desain dengan kalkulator harga interaktif dan garansi cetak ulang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
