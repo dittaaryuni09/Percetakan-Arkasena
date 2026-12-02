@@ -1,10 +1,15 @@
 import { ProductItem, SpecialPackage, Testimonial, FAQItem } from '../types';
+import heroImg from '../assets/images/hero_printing_press_1790573715457.jpg';
+import stickerImg from '../assets/images/product_sticker_packaging_1790573728669.jpg';
+import bannerImg from '../assets/images/product_large_format_banner_1790573750114.jpg';
+import educationImg from '../assets/images/product_education_books_1790573763173.jpg';
+import merchandiseImg from '../assets/images/product_merchandise_dtf_1790573774133.jpg';
 
-export const HERO_IMAGE = '/src/assets/images/hero_printing_press_1790573715457.jpg';
-export const STICKER_IMAGE = '/src/assets/images/product_sticker_packaging_1790573728669.jpg';
-export const BANNER_IMAGE = '/src/assets/images/product_large_format_banner_1790573750114.jpg';
-export const EDUCATION_IMAGE = '/src/assets/images/product_education_books_1790573763173.jpg';
-export const MERCHANDISE_IMAGE = '/src/assets/images/product_merchandise_dtf_1790573774133.jpg';
+export const HERO_IMAGE = heroImg;
+export const STICKER_IMAGE = stickerImg;
+export const BANNER_IMAGE = bannerImg;
+export const EDUCATION_IMAGE = educationImg;
+export const MERCHANDISE_IMAGE = merchandiseImg;
 
 export const COMPANY_INFO = {
   name: 'ArkaSena Digital Printing',
